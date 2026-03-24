@@ -1,0 +1,28 @@
+.danmaku-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.danmaku-text {
+  position: absolute;
+  right: -300px;
+  white-space: nowrap;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+  pointer-events: none;
+  animation: danmaku-scroll linear forwards;
+  font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes danmaku-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-100vw - 600px)); }
+}

@@ -1,0 +1,129 @@
+.video-card {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.1);
+}
+
+.card-thumb {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: #f1f2f3;
+  border-radius: 8px;
+}
+
+.card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s;
+}
+
+.video-card:hover .card-thumb img {
+  transform: scale(1.05);
+}
+
+.card-duration {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  background: rgba(0,0,0,.7);
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-hover-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .2s;
+}
+
+.video-card:hover .card-hover-play {
+  opacity: 1;
+}
+
+.card-info {
+  padding: 8px 4px 4px;
+}
+
+.card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #18191c;
+  margin: 0 0 6px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.card-uploader {
+  font-size: 12px;
+  color: #9499a0;
+}
+
+.card-uploader:hover { color: #fb7299; }
+
+.card-stats {
+  font-size: 12px;
+  color: #9499a0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Small variant for sidebar */
+.video-card.small {
+  display: flex;
+  gap: 10px;
+  background: transparent;
+  border-radius: 0;
+  padding: 8px 0;
+}
+
+.video-card.small:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.video-card.small .card-thumb {
+  width: 120px;
+  flex-shrink: 0;
+  aspect-ratio: 16/9;
+  border-radius: 6px;
+}
+
+.video-card.small .card-info {
+  flex: 1;
+  padding: 0;
+}
+
+.video-card.small .card-title {
+  font-size: 13px;
+  -webkit-line-clamp: 2;
+}
+
+.video-card.small .card-hover-play {
+  display: none;
+}

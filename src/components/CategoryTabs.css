@@ -1,0 +1,46 @@
+.category-tabs-wrap {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.category-tabs-wrap::-webkit-scrollbar { display: none; }
+
+.category-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0 12px;
+  min-width: max-content;
+}
+
+.cat-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e7e7e7;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  color: #505050;
+  transition: all .2s;
+  white-space: nowrap;
+}
+
+.cat-tab:hover {
+  border-color: #fb7299;
+  color: #fb7299;
+  background: #fff0f3;
+}
+
+.cat-tab.active {
+  background: #fb7299;
+  border-color: #fb7299;
+  color: #fff;
+  font-weight: 600;
+}
+
+.cat-icon { font-size: 16px; }
+.cat-name { font-size: 14px; }
